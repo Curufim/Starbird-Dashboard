@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Starbird branding is the cyan bird on black; the dashboard stays dark in
+   both system modes, single blue scheme, square geometry throughout. */
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0a1118;
+  --surface-alt: #0e1822;
+  --text: #d7e6f2;
+  --dim: #6b8296;
+  --border: #16222e;
+  --accent: #22c8f5;
+  --accent-deep: #1d6fe0;
+  --on-accent: #00131c;
+  --danger: #f0564f;
+  --radius: 0px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #0a1118;
+    --text: #d7e6f2;
+    --dim: #6b8296;
+    --border: #16222e;
+    --accent: #22c8f5;
+    --on-accent: #00131c;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
